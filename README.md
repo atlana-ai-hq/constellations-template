@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/atlana-ai-hq/.github/main/brand/primary-dark.svg">
+    <img src="https://raw.githubusercontent.com/atlana-ai-hq/.github/main/brand/primary-light.svg" alt="Atlana" width="96">
+  </picture>
+</p>
+
 # Constellations catalogue
 
 A catalogue of moons and Atlana packs for your team, for [atlana-moons](https://github.com/atlana-ai-hq/atlana-moons) and [atlana](https://github.com/atlana-ai-hq/atlana). Create your own with **Use this template** (it can be private).
