@@ -35,7 +35,7 @@ Then open a pull request. `moons publish --into` copies the moon to `moons/<name
 
 ## Checks
 
-Every pull request runs `station constellations check` (`.github/workflows/check.yml`, station installed from the atlana-station main branch): the file's format, then each entry: packs with the pack checks, moons with the moon checks. Run it yourself with `station constellations check`.
+Every pull request runs `station constellations check` (`.github/workflows/check.yml`, station pinned at v0.1.19): the file's format, then each entry: packs with the pack checks, moons with the moon checks. Run it yourself with `station constellations check`.
 
 A private catalogue's contributors are collaborators, not forks, so its CI may also use secrets, for example to run `moons validate`.
 
