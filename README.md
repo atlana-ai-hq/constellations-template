@@ -7,7 +7,7 @@
 
 # Constellations catalogue
 
-A catalogue of moons and Atlana packs for your team, for [atlana-moons](https://github.com/atlana-ai-hq/atlana-moons) and [atlana](https://github.com/atlana-ai-hq/atlana). Create your own with **Use this template** (it can be private).
+A catalogue of moons and Atlana packs for your team, for [atlana-moons](https://github.com/atlana-ai-hq/atlana-moons) and [Atlana Station](https://github.com/atlana-ai-hq/atlana-station). Create your own with **Use this template** (it can be private).
 
 ## Use it
 
@@ -20,8 +20,8 @@ constellations:
 ```
 
 - `moons search <words>` and `moons add <name>` (a name in several catalogues: `owner/repo/name`)
-- `ATLANA_CONSTELLATIONS=github:your-org/your-catalogue atlana install <pack-name>`
-- A private catalogue is read with `GITHUB_TOKEN` (moons) or your git credentials (atlana).
+- `ATLANA_CONSTELLATIONS=github:your-org/your-catalogue station install <pack-name>`
+- A private catalogue is read with `GITHUB_TOKEN` (moons) or your git credentials (station).
 
 ## Add a moon
 
@@ -35,7 +35,7 @@ Then open a pull request. `moons publish --into` copies the moon to `moons/<name
 
 ## Checks
 
-Every pull request runs `atlana constellations check` (`.github/workflows/check.yml`, atlana pinned and checked against its release checksums): the file's format, then each entry: packs with the pack checks, moons with the moon checks. Run it yourself with `atlana constellations check`.
+Every pull request runs `station constellations check` (`.github/workflows/check.yml`, station installed from the atlana-station main branch): the file's format, then each entry: packs with the pack checks, moons with the moon checks. Run it yourself with `station constellations check`.
 
 A private catalogue's contributors are collaborators, not forks, so its CI may also use secrets, for example to run `moons validate`.
 
