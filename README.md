@@ -33,9 +33,11 @@ cd your-catalogue && git checkout -b add-<moon> && git add -A && git commit -m "
 
 Then open a pull request. `moons publish --into` copies the moon to `moons/<name>/` and adds its entry with `"source": "./moons/<name>"`. A pack goes in `packs/<name>/` with an entry of `"kind": "pack"`, or any entry can point to another repo with `github:owner/repo//path@ref`.
 
+A moon entry may also say what the moon may do with `"role": "worker"` (or `orchestrator`, `watcher`); it must match the `role:` in the moon's `moon.yaml`, and packs take no role. `moons add` shows it before installing. Older moons (before v0.1.6) and station (before v0.1.26) refuse a catalogue that uses `role`.
+
 ## Checks
 
-Every pull request runs `station constellations check` (`.github/workflows/check.yml`, station pinned at v0.1.19): the file's format, then each entry: packs with the pack checks, moons with the moon checks. Run it yourself with `station constellations check`.
+Every pull request runs `station constellations check` (`.github/workflows/check.yml`, station pinned at v0.1.26): the file's format, then each entry: packs with the pack checks, moons with the moon checks. Run it yourself with `station constellations check`.
 
 A private catalogue's contributors are collaborators, not forks, so its CI may also use secrets, for example to run `moons validate`.
 
